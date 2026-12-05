@@ -1,0 +1,1560 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Koleksiyon | ArtIsis Accessories</title>
+  <meta name="description" content="ArtIsis Accessories koleksiyonu: doğal taş ve çelik kolye, küpe, yüzük ve bileklik modelleri.">
+  <meta name="theme-color" content="#4a2559">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="favicon.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+  <script src="js/filtre.js" defer></script>
+</head>
+<body>
+
+  <!-- Klavye ve ekran okuyucu kullanıcıları için: menüyü atlayıp içeriğe geç -->
+  <a href="#icerik" class="skip-link">İçeriğe geç</a>
+
+  <!-- Header ve Navbar -->
+  <header>
+    <div class="container">
+      <nav class="navbar" aria-label="Ana menü">
+        <a href="index.html" class="logo-link">
+          <!-- Yanında "ArtIsis" yazısı olduğu için alt boş: ekran okuyucu iki kez okumasın -->
+          <img src="logo.png" alt="" width="48" height="48">
+          <span class="brand-text">ArtIsis</span>
+        </a>
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link">Ana Sayfa</a></li>
+          <li><a href="koleksiyon.html" class="nav-link active" aria-current="page">Koleksiyon</a></li>
+          <li><a href="burclar.html" class="nav-link">Burcuna Özel</a></li>
+          <li><a href="siparis.html" class="nav-link">Sipariş Ver</a></li>
+          <li><a href="hakkimizda.html" class="nav-link">Hakkımızda</a></li>
+          <li><a href="iletisim.html" class="nav-link">İletişim</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="icerik">
+
+    <section class="page-head">
+      <div class="container">
+        <h1>Koleksiyon</h1>
+        <p>Doğal taş ve çelik, el yapımı ve öğrenci dostu fiyatlı 81 takı. Detayları ve yorumları görmek için bir ürüne tıkla.</p>
+        <ul class="chip-list combo-list" aria-label="Hızlı kategoriler">
+          <li><a href="koleksiyon.html?malzeme=dogal-tas&amp;tur=kolye" data-malzeme="dogal-tas" data-tur="kolye">Doğal Taş Kolyeler <span class="count">10</span></a></li>
+          <li><a href="koleksiyon.html?malzeme=dogal-tas&amp;tur=kupe" data-malzeme="dogal-tas" data-tur="kupe">Doğal Taş Küpeler <span class="count">12</span></a></li>
+          <li><a href="koleksiyon.html?malzeme=dogal-tas&amp;tur=yuzuk" data-malzeme="dogal-tas" data-tur="yuzuk">Doğal Taş Yüzükler <span class="count">9</span></a></li>
+          <li><a href="koleksiyon.html?malzeme=dogal-tas&amp;tur=bileklik" data-malzeme="dogal-tas" data-tur="bileklik">Doğal Taş Bileklikler <span class="count">10</span></a></li>
+          <li><a href="koleksiyon.html?malzeme=celik&amp;tur=kolye" data-malzeme="celik" data-tur="kolye">Çelik Kolyeler <span class="count">10</span></a></li>
+          <li><a href="koleksiyon.html?malzeme=celik&amp;tur=kupe" data-malzeme="celik" data-tur="kupe">Çelik Küpeler <span class="count">10</span></a></li>
+          <li><a href="koleksiyon.html?malzeme=celik&amp;tur=yuzuk" data-malzeme="celik" data-tur="yuzuk">Çelik Yüzükler <span class="count">10</span></a></li>
+          <li><a href="koleksiyon.html?malzeme=celik&amp;tur=bileklik" data-malzeme="celik" data-tur="bileklik">Çelik Bileklikler <span class="count">10</span></a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section-gap collection-section" id="urunler" aria-labelledby="urunler-baslik">
+      <div class="container">
+        <h2 class="section-title" id="urunler-baslik">Tüm Takılar</h2>
+
+        <form class="filter-bar" id="filtre" aria-label="Ürünleri filtrele">
+          <fieldset>
+            <legend>Malzeme</legend>
+            <label class="pill"><input type="radio" name="malzeme" value="hepsi" checked><span>Tümü</span></label>
+            <label class="pill"><input type="radio" name="malzeme" value="dogal-tas"><span>Doğal Taş</span></label>
+            <label class="pill"><input type="radio" name="malzeme" value="celik"><span>Çelik</span></label>
+          </fieldset>
+          <fieldset>
+            <legend>Ürün türü</legend>
+            <label class="pill"><input type="radio" name="tur" value="hepsi" checked><span>Tümü</span></label>
+            <label class="pill"><input type="radio" name="tur" value="kolye"><span>Kolye</span></label>
+            <label class="pill"><input type="radio" name="tur" value="kupe"><span>Küpe</span></label>
+            <label class="pill"><input type="radio" name="tur" value="yuzuk"><span>Yüzük</span></label>
+            <label class="pill"><input type="radio" name="tur" value="bileklik"><span>Bileklik</span></label>
+          </fieldset>
+          <label class="sort">Sırala
+            <select name="sirala">
+              <option value="onerilen">Önerilen</option>
+              <option value="artan">Fiyat: Düşükten yükseğe</option>
+              <option value="azalan">Fiyat: Yüksekten düşüğe</option>
+            </select>
+          </label>
+        </form>
+        <p class="filter-result" id="sonuc" aria-live="polite">81 ürün listeleniyor</p>
+
+        <div class="grid-4" id="urun-listesi">
+          <article class="card card--link" data-tur="kolye" data-malzeme="dogal-tas" data-fiyat="180" data-sira="0">
+            <div class="card-img-top">
+              <img src="kolye-luna-ametist.jpg" alt="" width="600" height="600" loading="lazy" style="object-position: center 50%;">
+              <span class="mat-badge mat-badge--dogal-tas">Doğal Taş</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Kolye · Ametist</span>
+              <h3 class="card-title"><a href="urunler/luna-ametist.html" class="card-link">Luna Ametist Kolye</a></h3>
+              <p class="card-text">Zihin dinginliğini simgeleyen ametist taşı ve ay figürü detaylı minimalist kolye.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 5,0 yıldız">★★★★★<span class="stars-off"></span></span> <span>5,0 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">180 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--link" data-tur="kolye" data-malzeme="dogal-tas" data-fiyat="220" data-sira="1">
+            <div class="card-img-top">
+              <img src="gorseller/kolye-ametist-inci-cicek.jpg" alt="" width="600" height="600" loading="lazy">
+              <span class="mat-badge mat-badge--dogal-tas">Doğal Taş</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Kolye · Ametist</span>
+              <h3 class="card-title"><a href="urunler/ametist-inci-cicek.html" class="card-link">Ametist ve İnci Çiçek Kolye</a></h3>
+              <p class="card-text">Mor ametist kırık taşlar, tatlı su incileri ve mor taşlı çiçek ucuyla zarif kolye.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 5,0 yıldız">★★★★★<span class="stars-off"></span></span> <span>5,0 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">220 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--link" data-tur="kolye" data-malzeme="dogal-tas" data-fiyat="230" data-sira="2">
+            <div class="card-img-top">
+              <img src="gorseller/kolye-akuamarin-gunes.jpg" alt="" width="600" height="600" loading="lazy">
+              <span class="mat-badge mat-badge--dogal-tas">Doğal Taş</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Kolye · Akuamarin</span>
+              <h3 class="card-title"><a href="urunler/akuamarin-gunes.html" class="card-link">Akuamarin Güneş Kolye</a></h3>
+              <p class="card-text">Buz mavisi akuamarin kırık taşlar, tatlı su incileri, zirkon taşlı güneş ucu ve zincir sallantılı kolye.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 4,7 yıldız">★★★★★<span class="stars-off"></span></span> <span>4,7 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">230 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--link" data-tur="kolye" data-malzeme="dogal-tas" data-fiyat="175" data-sira="3">
+            <div class="card-img-top">
+              <img src="gorseller/kolye-yesil-kedigozu-yildiz.jpg" alt="" width="600" height="600" loading="lazy">
+              <span class="mat-badge mat-badge--dogal-tas">Doğal Taş</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Kolye · Kedigözü</span>
+              <h3 class="card-title"><a href="urunler/yesil-kedigozu-yildiz.html" class="card-link">Yeşil Kedigözü Yıldız Kolye</a></h3>
+              <p class="card-text">Zeytin yeşili kedigözü boncuklar, altın rengi ara boncuklar ve yıldız ucuyla kolye.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 4,7 yıldız">★★★★★<span class="stars-off"></span></span> <span>4,7 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">175 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--link" data-tur="kolye" data-malzeme="dogal-tas" data-fiyat="210" data-sira="4">
+            <div class="card-img-top">
+              <img src="gorseller/kolye-sari-jasper-gunes.jpg" alt="" width="600" height="600" loading="lazy">
+              <span class="mat-badge mat-badge--dogal-tas">Doğal Taş</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Kolye · Sarı jasper</span>
+              <h3 class="card-title"><a href="urunler/sari-jasper-gunes.html" class="card-link">Sarı Jasper Güneş Kolye</a></h3>
+              <p class="card-text">Bal tonlarında sarı jasper kırık taşlar, tatlı su incileri, zirkon taşlı güneş ve madalyon uçlarla kolye.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 4,7 yıldız">★★★★★<span class="stars-off"></span></span> <span>4,7 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">210 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--link" data-tur="kolye" data-malzeme="dogal-tas" data-fiyat="240" data-sira="5">
+            <div class="card-img-top">
+              <img src="gorseller/kolye-kaplan-gozu-cift.jpg" alt="" width="600" height="600" loading="lazy">
+              <span class="mat-badge mat-badge--dogal-tas">Doğal Taş</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Kolye · Kaplan gözü</span>
+              <h3 class="card-title"><a href="urunler/kaplan-gozu-cift-sira.html" class="card-link">Kaplan Gözü Çift Sıra Kolye</a></h3>
+              <p class="card-text">Silindir kaplan gözü taşları ve kristal boncuklu sıra ile dalgalı zincirde kaplan gözü ucundan oluşan çift sıra kolye.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 4,7 yıldız">★★★★★<span class="stars-off"></span></span> <span>4,7 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">240 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--link" data-tur="kolye" data-malzeme="dogal-tas" data-fiyat="195" data-sira="6">
+            <div class="card-img-top">
+              <img src="gorseller/kolye-kaplan-gozu-tel-sarma.jpg" alt="" width="600" height="600" loading="lazy">
+              <span class="mat-badge mat-badge--dogal-tas">Doğal Taş</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Kolye · Kaplan gözü</span>
+              <h3 class="card-title"><a href="urunler/kaplan-gozu-tel-sarma.html" class="card-link">Kaplan Gözü Tel Sarma Kolye</a></h3>
+              <p class="card-text">Bakır tel sarma tekniğiyle el yapımı, damla kaplan gözü taşlı kolye.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 4,7 yıldız">★★★★★<span class="stars-off"></span></span> <span>4,7 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">195 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--link" data-tur="kolye" data-malzeme="dogal-tas" data-fiyat="210" data-sira="7">
+            <div class="card-img-top">
+              <img src="gorseller/kolye-karnelyan-oval.jpg" alt="" width="600" height="600" loading="lazy">
+              <span class="mat-badge mat-badge--dogal-tas">Doğal Taş</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Kolye · Karnelyan</span>
+              <h3 class="card-title"><a href="urunler/karnelyan-oval.html" class="card-link">Karnelyan Oval Kolye</a></h3>
+              <p class="card-text">Fasetalı oval turuncu karnelyan taşı, zirkon taşlı gümüş rengi kıvrımlı çerçeveyle kolye.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 5,0 yıldız">★★★★★<span class="stars-off"></span></span> <span>5,0 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">210 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--link" data-tur="kolye" data-malzeme="dogal-tas" data-fiyat="200" data-sira="8">
+            <div class="card-img-top">
+              <img src="gorseller/kolye-rodonit-oval.jpg" alt="" width="600" height="600" loading="lazy">
+              <span class="mat-badge mat-badge--dogal-tas">Doğal Taş</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Kolye · Rodonit</span>
+              <h3 class="card-title"><a href="urunler/rodonit-oval.html" class="card-link">Rodonit Oval Kolye</a></h3>
+              <p class="card-text">Pembe-siyah damarlı oval rodonit taşı ve tel işlemeli gümüş rengi yuvalı kolye.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 5,0 yıldız">★★★★★<span class="stars-off"></span></span> <span>5,0 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">200 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--link" data-tur="kolye" data-malzeme="dogal-tas" data-fiyat="165" data-sira="9">
+            <div class="card-img-top">
+              <img src="gorseller/kolye-akuamarin-markiz.jpg" alt="" width="600" height="600" loading="lazy">
+              <span class="mat-badge mat-badge--dogal-tas">Doğal Taş</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Kolye · Akuamarin</span>
+              <h3 class="card-title"><a href="urunler/akuamarin-markiz.html" class="card-link">Akuamarin Markiz Kolye</a></h3>
+              <p class="card-text">İnce altın rengi zincirde markiz kesim akuamarin taşlı minimal kolye.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 4,7 yıldız">★★★★★<span class="stars-off"></span></span> <span>4,7 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">165 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--link" data-tur="kolye" data-malzeme="celik" data-fiyat="165" data-sira="10">
+            <div class="card-img-top">
+              <img src="gorseller/kolye-celik-ay-baykus.jpg" alt="" width="600" height="600" loading="lazy">
+              <span class="mat-badge mat-badge--celik">Çelik</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Kolye · Altın ve gümüş renk çelik</span>
+              <h3 class="card-title"><a href="urunler/celik-ay-baykus.html" class="card-link">Ay ve Baykuş Çelik Kolye</a></h3>
+              <p class="card-text">Hilal üzerinde oturan minik baykuş figürlü, çift renkli çelik kolye.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 4,7 yıldız">★★★★★<span class="stars-off"></span></span> <span>4,7 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">165 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--link" data-tur="kolye" data-malzeme="celik" data-fiyat="160" data-sira="11">
+            <div class="card-img-top">
+              <img src="gorseller/kolye-celik-sakura.jpg" alt="" width="600" height="600" loading="lazy">
+              <span class="mat-badge mat-badge--celik">Çelik</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Kolye · Pembe mine detayı</span>
+              <h3 class="card-title"><a href="urunler/celik-sakura-kolye.html" class="card-link">Pembe Sakura Çiçeği Çelik Kolye</a></h3>
+              <p class="card-text">Pembe mineli beş yapraklı sakura çiçeği figürlü, altın renk çelik kolye.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 5,0 yıldız">★★★★★<span class="stars-off"></span></span> <span>5,0 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">160 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--link" data-tur="kolye" data-malzeme="celik" data-fiyat="170" data-sira="12">
+            <div class="card-img-top">
+              <img src="gorseller/kolye-celik-spiral-gunes.jpg" alt="" width="600" height="600" loading="lazy">
+              <span class="mat-badge mat-badge--celik">Çelik</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Kolye · Zirkon taş detayı</span>
+              <h3 class="card-title"><a href="urunler/celik-spiral-gunes.html" class="card-link">Zirkon Taşlı Spiral Güneş Çelik Kolye</a></h3>
+              <p class="card-text">Spiral formu zirkon taşlarla işlenmiş güneş figürlü, altın renk çelik kolye.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 5,0 yıldız">★★★★★<span class="stars-off"></span></span> <span>5,0 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">170 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--link" data-tur="kolye" data-malzeme="celik" data-fiyat="170" data-sira="13">
+            <div class="card-img-top">
+              <img src="gorseller/kolye-celik-lilyum.jpg" alt="" width="600" height="600" loading="lazy">
+              <span class="mat-badge mat-badge--celik">Çelik</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Kolye · Pembe zirkon taş detayı</span>
+              <h3 class="card-title"><a href="urunler/celik-lilyum.html" class="card-link">Pembe Zirkon Taşlı Lilyum Çelik Kolye</a></h3>
+              <p class="card-text">Pembe zirkon taşlı lilyum çiçeği figürlü, altın renk çelik kolye.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 4,7 yıldız">★★★★★<span class="stars-off"></span></span> <span>4,7 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">170 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--link" data-tur="kolye" data-malzeme="celik" data-fiyat="180" data-sira="14">
+            <div class="card-img-top">
+              <img src="gorseller/kolye-celik-kelebek.jpg" alt="" width="600" height="600" loading="lazy">
+              <span class="mat-badge mat-badge--celik">Çelik</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Kolye · Beyaz saten mine, zirkon taş</span>
+              <h3 class="card-title"><a href="urunler/celik-kelebek.html" class="card-link">Beyaz Saten Mineli Üç Kelebek Çelik Kolye</a></h3>
+              <p class="card-text">Sedef görünümlü beyaz saten mineli üç kelebek figürlü, altın renk çelik kolye.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 4,7 yıldız">★★★★★<span class="stars-off"></span></span> <span>4,7 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">180 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--link" data-tur="kolye" data-malzeme="celik" data-fiyat="160" data-sira="15">
+            <div class="card-img-top">
+              <img src="gorseller/kolye-celik-zirkon-gunes.jpg" alt="" width="600" height="600" loading="lazy">
+              <span class="mat-badge mat-badge--celik">Çelik</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Kolye · Zirkon taş detayı</span>
+              <h3 class="card-title"><a href="urunler/celik-zirkon-gunes.html" class="card-link">Zirkon Taşlı Güneş Çelik Kolye</a></h3>
+              <p class="card-text">Ortasında yuvarlak taş, ışınlarında zirkon taşlar bulunan minimal güneş kolye.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 4,7 yıldız">★★★★★<span class="stars-off"></span></span> <span>4,7 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">160 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--link" data-tur="kolye" data-malzeme="celik" data-fiyat="150" data-sira="16">
+            <div class="card-img-top">
+              <img src="gorseller/kolye-celik-altin-lilyum.jpg" alt="" width="600" height="600" loading="lazy">
+              <span class="mat-badge mat-badge--celik">Çelik</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Kolye · Altın renk çelik</span>
+              <h3 class="card-title"><a href="urunler/celik-altin-lilyum.html" class="card-link">Altın Rengi Lilyum Çelik Kolye</a></h3>
+              <p class="card-text">Tamamı altın renk, dokulu yapraklı lilyum çiçeği figürlü çelik kolye.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 4,7 yıldız">★★★★★<span class="stars-off"></span></span> <span>4,7 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">150 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--link" data-tur="kolye" data-malzeme="celik" data-fiyat="165" data-sira="17">
+            <div class="card-img-top">
+              <img src="gorseller/kolye-celik-pembe-tomurcuk-lilyum.jpg" alt="" width="600" height="600" loading="lazy">
+              <span class="mat-badge mat-badge--celik">Çelik</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Kolye · Pembe mine detayı</span>
+              <h3 class="card-title"><a href="urunler/celik-pembe-tomurcuk-lilyum.html" class="card-link">Pembe Tomurcuklu Lilyum Çelik Kolye</a></h3>
+              <p class="card-text">Pembe mineli yaprakları ve altın tomurcuklu lilyum figürlü çelik kolye.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 4,7 yıldız">★★★★★<span class="stars-off"></span></span> <span>4,7 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">165 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--link" data-tur="kolye" data-malzeme="celik" data-fiyat="165" data-sira="18">
+            <div class="card-img-top">
+              <img src="gorseller/kolye-celik-mavi-lilyum.jpg" alt="" width="600" height="600" loading="lazy">
+              <span class="mat-badge mat-badge--celik">Çelik</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Kolye · Mavi-beyaz mine detayı</span>
+              <h3 class="card-title"><a href="urunler/celik-mavi-lilyum.html" class="card-link">Mavi Lilyum Çelik Kolye</a></h3>
+              <p class="card-text">Beyaz ve turkuaz mine geçişli lilyum figürlü, altın renk çelik kolye.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 5,0 yıldız">★★★★★<span class="stars-off"></span></span> <span>5,0 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">165 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--link" data-tur="kolye" data-malzeme="celik" data-fiyat="190" data-sira="19">
+            <div class="card-img-top">
+              <img src="gorseller/kolye-celik-rapunzel-lilyum.jpg" alt="" width="600" height="600" loading="lazy">
+              <span class="mat-badge mat-badge--celik">Çelik</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Kolye · Zirkon taş, pembe mine</span>
+              <h3 class="card-title"><a href="urunler/celik-rapunzel-lilyum.html" class="card-link">Sarmaşık Detaylı Rapunzel Pembe Lilyum Kolye</a></h3>
+              <p class="card-text">Zirkon taşlı sarmaşık zincir ve taçlı pembe lilyum figürlü masalsı çelik kolye.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 4,7 yıldız">★★★★★<span class="stars-off"></span></span> <span>4,7 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">190 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--link" data-tur="kupe" data-malzeme="dogal-tas" data-fiyat="130" data-sira="20">
+            <div class="card-img-top">
+              <img src="kupe-gaia-aventurin.jpg" alt="" width="600" height="600" loading="lazy" style="object-position: center 55%;">
+              <span class="mat-badge mat-badge--dogal-tas">Doğal Taş</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Küpe · Aventurin</span>
+              <h3 class="card-title"><a href="urunler/gaia-aventurin.html" class="card-link">Gaia Aventurin Küpe</a></h3>
+              <p class="card-text">Şans taşı olarak bilinen aventurin detaylı, hafif ve şık günlük küpe.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 4,7 yıldız">★★★★★<span class="stars-off"></span></span> <span>4,7 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">130 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--link" data-tur="kupe" data-malzeme="dogal-tas" data-fiyat="140" data-sira="21">
+            <div class="card-img-top">
+              <img src="gorseller/kupe-ametist-oval.jpg" alt="" width="600" height="600" loading="lazy">
+              <span class="mat-badge mat-badge--dogal-tas">Doğal Taş</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Küpe · Ametist</span>
+              <h3 class="card-title"><a href="urunler/ametist-damla.html" class="card-link">Ametist Oval Damla Küpe</a></h3>
+              <p class="card-text">Fasetalı oval ametist taşları, altın rengi çerçeve ve kancayla zarif sallantılı küpe.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 5,0 yıldız">★★★★★<span class="stars-off"></span></span> <span>5,0 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">140 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--link" data-tur="kupe" data-malzeme="dogal-tas" data-fiyat="185" data-sira="22">
+            <div class="card-img-top">
+              <img src="gorseller/kupe-amazonit-damla.jpg" alt="" width="600" height="600" loading="lazy">
+              <span class="mat-badge mat-badge--dogal-tas">Doğal Taş</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Küpe · Amazonit, aventurin</span>
+              <h3 class="card-title"><a href="urunler/amazonit-damla.html" class="card-link">Amazonit ve Aventurin Damla Küpe</a></h3>
+              <p class="card-text">Altın rengi çerçeveli üçgen ve damla amazonit taşları, ortada oval yeşil aventurinle uzun küpe.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 5,0 yıldız">★★★★★<span class="stars-off"></span></span> <span>5,0 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">185 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--link" data-tur="kupe" data-malzeme="dogal-tas" data-fiyat="145" data-sira="23">
+            <div class="card-img-top">
+              <img src="gorseller/kupe-labradorit.jpg" alt="" width="600" height="600" loading="lazy">
+              <span class="mat-badge mat-badge--dogal-tas">Doğal Taş</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Küpe · Labradorit</span>
+              <h3 class="card-title"><a href="urunler/labradorit-oval.html" class="card-link">Labradorit Oval Küpe</a></h3>
+              <p class="card-text">Gümüş rengi top vidalı, oval labradorit taşlı zarif küpe.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 5,0 yıldız">★★★★★<span class="stars-off"></span></span> <span>5,0 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">145 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--link" data-tur="kupe" data-malzeme="dogal-tas" data-fiyat="120" data-sira="24">
+            <div class="card-img-top">
+              <img src="gorseller/kupe-jasper-bronz.jpg" alt="" width="600" height="600" loading="lazy">
+              <span class="mat-badge mat-badge--dogal-tas">Doğal Taş</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Küpe · Kaplan gözü</span>
+              <h3 class="card-title"><a href="urunler/kaplan-gozu-bronz.html" class="card-link">Kaplan Gözü Bronz Damla Küpe</a></h3>
+              <p class="card-text">Kaplan gözü boncuklar ve bronz rengi işlemeli damla uçlarla vintage küpe.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 4,7 yıldız">★★★★★<span class="stars-off"></span></span> <span>4,7 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">120 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--link" data-tur="kupe" data-malzeme="dogal-tas" data-fiyat="160" data-sira="25">
+            <div class="card-img-top">
+              <img src="gorseller/kupe-sitrin-oval.jpg" alt="" width="600" height="600" loading="lazy">
+              <span class="mat-badge mat-badge--dogal-tas">Doğal Taş</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Küpe · Sitrin</span>
+              <h3 class="card-title"><a href="urunler/sitrin-oval.html" class="card-link">Sitrin Oval Vintage Küpe</a></h3>
+              <p class="card-text">Bronz işlemeli çerçevede oval kesim sitrin taşlı, kilitli vintage küpe.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 4,7 yıldız">★★★★★<span class="stars-off"></span></span> <span>4,7 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">160 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--link" data-tur="kupe" data-malzeme="dogal-tas" data-fiyat="145" data-sira="26">
+            <div class="card-img-top">
+              <img src="gorseller/kupe-ametist-turkuaz.jpg" alt="" width="600" height="600" loading="lazy">
+              <span class="mat-badge mat-badge--dogal-tas">Doğal Taş</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Küpe · Ametist, turkuaz</span>
+              <h3 class="card-title"><a href="urunler/ametist-turkuaz.html" class="card-link">Ametist ve Turkuaz Sallantılı Küpe</a></h3>
+              <p class="card-text">Ham ametist ve damarlı turkuaz taşların altın rengi boncuklarla buluştuğu uzun sallantılı küpe.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 4,7 yıldız">★★★★★<span class="stars-off"></span></span> <span>4,7 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">145 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--link" data-tur="kupe" data-malzeme="dogal-tas" data-fiyat="165" data-sira="27">
+            <div class="card-img-top">
+              <img src="gorseller/kupe-turkuaz-damla.jpg" alt="" width="600" height="600" loading="lazy">
+              <span class="mat-badge mat-badge--dogal-tas">Doğal Taş</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Küpe · Turkuaz kristal</span>
+              <h3 class="card-title"><a href="urunler/turkuaz-damla.html" class="card-link">Turkuaz Damla Çerçeveli Küpe</a></h3>
+              <p class="card-text">Burgu desenli altın rengi damla çerçeve içinde turkuaz taşlar ve minik inci detaylı küpe.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 5,0 yıldız">★★★★★<span class="stars-off"></span></span> <span>5,0 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">165 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--link" data-tur="kupe" data-malzeme="dogal-tas" data-fiyat="170" data-sira="28">
+            <div class="card-img-top">
+              <img src="gorseller/kupe-sodalit-akuamarin-halka.jpg" alt="" width="600" height="600" loading="lazy">
+              <span class="mat-badge mat-badge--dogal-tas">Doğal Taş</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Küpe · Sodalit, akuamarin</span>
+              <h3 class="card-title"><a href="urunler/sodalit-akuamarin-halka.html" class="card-link">Deniz Esintisi Sodalit ve Akuamarin Halka Küpe</a></h3>
+              <p class="card-text">Altın rengi kalın halkaya sodalit, akuamarin, kristal kuvars, sedef boncuk ve deniz kabuğu asılmış salkım küpe.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 4,7 yıldız">★★★★★<span class="stars-off"></span></span> <span>4,7 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">170 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--link" data-tur="kupe" data-malzeme="dogal-tas" data-fiyat="135" data-sira="29">
+            <div class="card-img-top">
+              <img src="gorseller/kupe-yesim-uclu.jpg" alt="" width="600" height="600" loading="lazy">
+              <span class="mat-badge mat-badge--dogal-tas">Doğal Taş</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Küpe · Yeşim (jade)</span>
+              <h3 class="card-title"><a href="urunler/yesim-uclu-boncuk.html" class="card-link">Yeşim Üçlü Boncuk Küpe</a></h3>
+              <p class="card-text">Gümüş rengi kanca ve çiçek başlıklı, üç yeşil yeşim boncuklu uzun küpe.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 4,7 yıldız">★★★★★<span class="stars-off"></span></span> <span>4,7 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">135 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--link" data-tur="kupe" data-malzeme="dogal-tas" data-fiyat="120" data-sira="30">
+            <div class="card-img-top">
+              <img src="gorseller/kupe-yosun-akik-bronz.jpg" alt="" width="600" height="600" loading="lazy">
+              <span class="mat-badge mat-badge--dogal-tas">Doğal Taş</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Küpe · Yosun akik</span>
+              <h3 class="card-title"><a href="urunler/yosun-akik-bronz.html" class="card-link">Yosun Akik Bronz Küpe</a></h3>
+              <p class="card-text">Yeşil akik ve yosun akik boncuklar, bronz rengi baklava motifli uçlarla vintage küpe.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 4,7 yıldız">★★★★★<span class="stars-off"></span></span> <span>4,7 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">120 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--link" data-tur="kupe" data-malzeme="dogal-tas" data-fiyat="130" data-sira="31">
+            <div class="card-img-top">
+              <img src="gorseller/kupe-ham-ametist.jpg" alt="" width="600" height="600" loading="lazy">
+              <span class="mat-badge mat-badge--dogal-tas">Doğal Taş</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Küpe · Ametist</span>
+              <h3 class="card-title"><a href="urunler/ham-ametist.html" class="card-link">Ham Ametist Küpe</a></h3>
+              <p class="card-text">İşlenmemiş ham ametist parçaları ve altın rengi başlıklı minimal halka küpe.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 4,7 yıldız">★★★★★<span class="stars-off"></span></span> <span>4,7 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">130 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--link" data-tur="kupe" data-malzeme="celik" data-fiyat="150" data-sira="32">
+            <div class="card-img-top">
+              <img src="gorseller/kupe-celik-opal-gunes.jpg" alt="" width="600" height="600" loading="lazy">
+              <span class="mat-badge mat-badge--celik">Çelik</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Küpe · Pembe opal taş, zirkon</span>
+              <h3 class="card-title"><a href="urunler/celik-opal-gunes-kupe.html" class="card-link">Vintage Pembe Opal Taşlı Güneş Küpe</a></h3>
+              <p class="card-text">Halka kancalı, pembe opal taşlı ve zirkon ışınlı vintage güneş küpe.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 4,7 yıldız">★★★★★<span class="stars-off"></span></span> <span>4,7 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">150 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--link" data-tur="kupe" data-malzeme="celik" data-fiyat="140" data-sira="33">
+            <div class="card-img-top">
+              <img src="gorseller/kupe-celik-sakura-sallanti.jpg" alt="" width="600" height="600" loading="lazy">
+              <span class="mat-badge mat-badge--celik">Çelik</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Küpe · Zirkon taş, mine</span>
+              <h3 class="card-title"><a href="urunler/celik-sakura-kupe.html" class="card-link">Vintage Sakura Çiçeği Sallantılı Küpe</a></h3>
+              <p class="card-text">Zirkon taş zincirli, krem mineli sakura çiçeği sallantılı küpe.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 4,7 yıldız">★★★★★<span class="stars-off"></span></span> <span>4,7 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">140 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--link" data-tur="kupe" data-malzeme="celik" data-fiyat="155" data-sira="34">
+            <div class="card-img-top">
+              <img src="gorseller/kupe-celik-yesil-cicek-inci.jpg" alt="" width="600" height="600" loading="lazy">
+              <span class="mat-badge mat-badge--celik">Çelik</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Küpe · Yeşil mine, inci</span>
+              <h3 class="card-title"><a href="urunler/celik-yesil-cicek-kupe.html" class="card-link">Yeşil Çiçek ve İnci Detaylı Küpe</a></h3>
+              <p class="card-text">Zümrüt yeşili mineli yonca çiçeği ve damla inci detaylı vintage küpe.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 4,7 yıldız">★★★★★<span class="stars-off"></span></span> <span>4,7 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">155 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--link" data-tur="kupe" data-malzeme="celik" data-fiyat="155" data-sira="35">
+            <div class="card-img-top">
+              <img src="gorseller/kupe-celik-beyaz-cicek-inci.jpg" alt="" width="600" height="600" loading="lazy">
+              <span class="mat-badge mat-badge--celik">Çelik</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Küpe · Beyaz mine, inci</span>
+              <h3 class="card-title"><a href="urunler/celik-beyaz-cicek-kupe.html" class="card-link">Beyaz Çiçek ve Damla İnci Detaylı Küpe</a></h3>
+              <p class="card-text">Krem-beyaz mineli çiçek ve damla inci detaylı zarif küpe.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 5,0 yıldız">★★★★★<span class="stars-off"></span></span> <span>5,0 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">155 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--link" data-tur="kupe" data-malzeme="celik" data-fiyat="165" data-sira="36">
+            <div class="card-img-top">
+              <img src="gorseller/kupe-celik-melek-kanadi.jpg" alt="" width="600" height="600" loading="lazy">
+              <span class="mat-badge mat-badge--celik">Çelik</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Küpe · Zirkon taş, inci görünümlü damla</span>
+              <h3 class="card-title"><a href="urunler/celik-melek-kanadi-kupe.html" class="card-link">Taşlı Melek Kanadı ve İnci Görünümlü Damla Küpe</a></h3>
+              <p class="card-text">Koyu taşlarla işlenmiş melek kanadı ve inci görünümlü damla detaylı vintage küpe.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 5,0 yıldız">★★★★★<span class="stars-off"></span></span> <span>5,0 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">165 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--link" data-tur="kupe" data-malzeme="celik" data-fiyat="160" data-sira="37">
+            <div class="card-img-top">
+              <img src="gorseller/kupe-celik-beyaz-gul.jpg" alt="" width="600" height="600" loading="lazy">
+              <span class="mat-badge mat-badge--celik">Çelik</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Küpe · Yeşil mine, beyaz gül, inci</span>
+              <h3 class="card-title"><a href="urunler/celik-beyaz-gul-kupe.html" class="card-link">Vintage Beyaz Gül Tasarım Renkli Küpe</a></h3>
+              <p class="card-text">Zümrüt yeşili mine üzerinde beyaz gül figürü ve inci sallantılı oval vintage küpe.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 4,7 yıldız">★★★★★<span class="stars-off"></span></span> <span>4,7 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">160 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--link" data-tur="kupe" data-malzeme="celik" data-fiyat="130" data-sira="38">
+            <div class="card-img-top">
+              <img src="gorseller/kupe-celik-inci-cicek.jpg" alt="" width="600" height="600" loading="lazy">
+              <span class="mat-badge mat-badge--celik">Çelik</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Küpe · İnci, zirkon taş</span>
+              <h3 class="card-title"><a href="urunler/celik-inci-cicek-kupe.html" class="card-link">Vintage İnci Çiçek Küpe</a></h3>
+              <p class="card-text">İnci yapraklı, zirkon taş göbekli ve taşlı yapraklı minik çiçek küpe.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 4,7 yıldız">★★★★★<span class="stars-off"></span></span> <span>4,7 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">130 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--link" data-tur="kupe" data-malzeme="celik" data-fiyat="170" data-sira="39">
+            <div class="card-img-top">
+              <img src="gorseller/kupe-celik-kalp-kelebek.jpg" alt="" width="600" height="600" loading="lazy">
+              <span class="mat-badge mat-badge--celik">Çelik</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Küpe · Zirkon taş</span>
+              <h3 class="card-title"><a href="urunler/celik-kalp-kelebek-kupe.html" class="card-link">Zirkon Taşlı Kalp ve Kelebek Detaylı Sallantılı Küpe</a></h3>
+              <p class="card-text">Dantel işlemeli kalp çerçeve, kalp kesim zirkon taş, kelebek ve fiyonk detaylı sallantılı küpe.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 4,7 yıldız">★★★★★<span class="stars-off"></span></span> <span>4,7 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">170 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--link" data-tur="kupe" data-malzeme="celik" data-fiyat="165" data-sira="40">
+            <div class="card-img-top">
+              <img src="gorseller/kupe-celik-kus-inci.jpg" alt="" width="600" height="600" loading="lazy">
+              <span class="mat-badge mat-badge--celik">Çelik</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Küpe · Yeşil taş, mine çiçek, inci</span>
+              <h3 class="card-title"><a href="urunler/celik-kus-inci-kupe.html" class="card-link">Kuş ve İnci Detaylı Sallantılı Küpe</a></h3>
+              <p class="card-text">Halka içinde dala konmuş kuş figürü, beyaz mine çiçek ve inci sallantılı vintage küpe.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 4,7 yıldız">★★★★★<span class="stars-off"></span></span> <span>4,7 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">165 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--link" data-tur="kupe" data-malzeme="celik" data-fiyat="160" data-sira="41">
+            <div class="card-img-top">
+              <img src="gorseller/kupe-celik-mavi-mor-cicek.jpg" alt="" width="600" height="600" loading="lazy">
+              <span class="mat-badge mat-badge--celik">Çelik</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Küpe · Mine çiçek, yeşil taş</span>
+              <h3 class="card-title"><a href="urunler/celik-mavi-mor-cicek-kupe.html" class="card-link">Mavi ve Mor Çiçekli Sallantılı Küpe</a></h3>
+              <p class="card-text">Lila-mor mine çiçekler ve yeşil taşlı yapraklardan uzun sallantılı küpe.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 4,7 yıldız">★★★★★<span class="stars-off"></span></span> <span>4,7 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">160 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--link" data-tur="yuzuk" data-malzeme="dogal-tas" data-fiyat="150" data-sira="42">
+            <div class="card-img-top">
+              <img src="gorseller/yuzuk-ametist-oval-gumus.jpg" alt="" width="600" height="600" loading="lazy">
+              <span class="mat-badge mat-badge--dogal-tas">Doğal Taş</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Yüzük · Ametist</span>
+              <h3 class="card-title"><a href="urunler/ametist-oval-gumus.html" class="card-link">Ametist Oval Ayarlanabilir Yüzük</a></h3>
+              <p class="card-text">Oval kabaşon ametist taşlı, işlemeli gümüş rengi yuvalı ve ucu açık ayarlanabilir yüzük.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 5,0 yıldız">★★★★★<span class="stars-off"></span></span> <span>5,0 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">150 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--link" data-tur="yuzuk" data-malzeme="dogal-tas" data-fiyat="210" data-sira="43">
+            <div class="card-img-top">
+              <img src="gorseller/yuzuk-sitrin-kabason.jpg" alt="" width="600" height="600" loading="lazy">
+              <span class="mat-badge mat-badge--dogal-tas">Doğal Taş</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Yüzük · Sitrin</span>
+              <h3 class="card-title"><a href="urunler/sitrin-kabason.html" class="card-link">Sitrin Kabaşon Dövme Yüzük</a></h3>
+              <p class="card-text">İri oval sitrin kabaşon taşı ve dövme desenli gümüş rengi geniş gövdeli yüzük.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 5,0 yıldız">★★★★★<span class="stars-off"></span></span> <span>5,0 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">210 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--link" data-tur="yuzuk" data-malzeme="dogal-tas" data-fiyat="140" data-sira="44">
+            <div class="card-img-top">
+              <img src="gorseller/yuzuk-ham-ametist-tel.jpg" alt="" width="600" height="600" loading="lazy">
+              <span class="mat-badge mat-badge--dogal-tas">Doğal Taş</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Yüzük · Ametist</span>
+              <h3 class="card-title"><a href="urunler/ham-ametist-tel.html" class="card-link">Ham Ametist Tel Sarma Yüzük</a></h3>
+              <p class="card-text">İşlenmemiş ham ametist taşı, altın rengi tellerle elde sarılmış ayarlanabilir yüzük.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 5,0 yıldız">★★★★★<span class="stars-off"></span></span> <span>5,0 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">140 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--link" data-tur="yuzuk" data-malzeme="dogal-tas" data-fiyat="140" data-sira="45">
+            <div class="card-img-top">
+              <img src="gorseller/yuzuk-ham-aventurin-tel.jpg" alt="" width="600" height="600" loading="lazy">
+              <span class="mat-badge mat-badge--dogal-tas">Doğal Taş</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Yüzük · Aventurin</span>
+              <h3 class="card-title"><a href="urunler/ham-aventurin-tel.html" class="card-link">Ham Aventurin Tel Sarma Yüzük</a></h3>
+              <p class="card-text">İşlenmemiş ham yeşil aventurin taşı, altın rengi tellerle elde sarılmış ayarlanabilir yüzük.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 4,7 yıldız">★★★★★<span class="stars-off"></span></span> <span>4,7 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">140 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--link" data-tur="yuzuk" data-malzeme="dogal-tas" data-fiyat="195" data-sira="46">
+            <div class="card-img-top">
+              <img src="gorseller/yuzuk-sitrin-oval-faset.jpg" alt="" width="600" height="600" loading="lazy">
+              <span class="mat-badge mat-badge--dogal-tas">Doğal Taş</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Yüzük · Sitrin</span>
+              <h3 class="card-title"><a href="urunler/sitrin-oval-faset.html" class="card-link">Sitrin Oval Fasetalı Yüzük</a></h3>
+              <p class="card-text">Pırıl pırıl fasetalı oval sitrin taşı ve zarif tırnaklı gümüş rengi gövdeli yüzük.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 5,0 yıldız">★★★★★<span class="stars-off"></span></span> <span>5,0 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">195 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--link" data-tur="yuzuk" data-malzeme="dogal-tas" data-fiyat="150" data-sira="47">
+            <div class="card-img-top">
+              <img src="gorseller/yuzuk-kaplan-gozu-rose.jpg" alt="" width="600" height="600" loading="lazy">
+              <span class="mat-badge mat-badge--dogal-tas">Doğal Taş</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Yüzük · Kaplan gözü</span>
+              <h3 class="card-title"><a href="urunler/kaplan-gozu-rose.html" class="card-link">Kaplan Gözü Rose Ayarlanabilir Yüzük</a></h3>
+              <p class="card-text">Oval kaplan gözü taşlı, rose altın rengi tırnaklı yuvalı ve ucu açık ayarlanabilir yüzük.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 4,7 yıldız">★★★★★<span class="stars-off"></span></span> <span>4,7 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">150 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--link" data-tur="yuzuk" data-malzeme="dogal-tas" data-fiyat="160" data-sira="48">
+            <div class="card-img-top">
+              <img src="gorseller/yuzuk-garnet-yildiz.jpg" alt="" width="600" height="600" loading="lazy">
+              <span class="mat-badge mat-badge--dogal-tas">Doğal Taş</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Yüzük · Garnet (lal taşı)</span>
+              <h3 class="card-title"><a href="urunler/garnet-oval.html" class="card-link">Garnet Oval Ayarlanabilir Yüzük</a></h3>
+              <p class="card-text">Koyu bordo oval garnet taşlı, işlemeli altın rengi yuvalı ve ucu açık ayarlanabilir yüzük.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 5,0 yıldız">★★★★★<span class="stars-off"></span></span> <span>5,0 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">160 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--link" data-tur="yuzuk" data-malzeme="dogal-tas" data-fiyat="150" data-sira="49">
+            <div class="card-img-top">
+              <img src="gorseller/yuzuk-aytasi-damla.jpg" alt="" width="600" height="600" loading="lazy">
+              <span class="mat-badge mat-badge--dogal-tas">Doğal Taş</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Yüzük · Ay taşı</span>
+              <h3 class="card-title"><a href="urunler/aytasi-damla.html" class="card-link">Ay Taşı Damla Ayarlanabilir Yüzük</a></h3>
+              <p class="card-text">Süt beyazı damla ay taşı, gümüş rengi tırnaklı yuvalı ve ucu açık ayarlanabilir yüzük.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 4,7 yıldız">★★★★★<span class="stars-off"></span></span> <span>4,7 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">150 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--link" data-tur="yuzuk" data-malzeme="dogal-tas" data-fiyat="185" data-sira="50">
+            <div class="card-img-top">
+              <img src="gorseller/yuzuk-pembe-turmalin-vintage.jpg" alt="" width="600" height="600" loading="lazy">
+              <span class="mat-badge mat-badge--dogal-tas">Doğal Taş</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Yüzük · Turmalin</span>
+              <h3 class="card-title"><a href="urunler/pembe-turmalin-vintage.html" class="card-link">Pembe Turmalin Vintage Yüzük</a></h3>
+              <p class="card-text">Oksitli gümüş rengi çiçek formlu çerçevede oval pembe turmalin taşlı vintage yüzük.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 4,7 yıldız">★★★★★<span class="stars-off"></span></span> <span>4,7 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">185 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--link" data-tur="yuzuk" data-malzeme="celik" data-fiyat="145" data-sira="51">
+            <div class="card-img-top">
+              <img src="gorseller/yuzuk-celik-sakura.jpg" alt="" width="600" height="600" loading="lazy">
+              <span class="mat-badge mat-badge--celik">Çelik</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Yüzük · Mavi-yeşil zirkon taş detayı</span>
+              <h3 class="card-title"><a href="urunler/celik-sakura-yuzuk.html" class="card-link">Mavi-Yeşil Taşlı Sakura Çiçeği Yüzük</a></h3>
+              <p class="card-text">Markiz kesim mavi-yeşil taşlı sakura çiçeği ve taşlı dal detaylı, altın renk çelik yüzük.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 4,7 yıldız">★★★★★<span class="stars-off"></span></span> <span>4,7 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">145 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--link" data-tur="yuzuk" data-malzeme="celik" data-fiyat="160" data-sira="52">
+            <div class="card-img-top">
+              <img src="gorseller/yuzuk-celik-opal-gunes.jpg" alt="" width="600" height="600" loading="lazy">
+              <span class="mat-badge mat-badge--celik">Çelik</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Yüzük · Pembe opal taş, zirkon</span>
+              <h3 class="card-title"><a href="urunler/celik-opal-gunes.html" class="card-link">Pembe Opal Taşlı Güneş Yüzük</a></h3>
+              <p class="card-text">Ortasında pembe opal taş, ışınlarında zirkon taşlar bulunan altın renk güneş yüzük.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 4,7 yıldız">★★★★★<span class="stars-off"></span></span> <span>4,7 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">160 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--link" data-tur="yuzuk" data-malzeme="celik" data-fiyat="150" data-sira="53">
+            <div class="card-img-top">
+              <img src="gorseller/yuzuk-celik-pembe-gunes.jpg" alt="" width="600" height="600" loading="lazy">
+              <span class="mat-badge mat-badge--celik">Çelik</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Yüzük · Pembe zirkon taş detayı</span>
+              <h3 class="card-title"><a href="urunler/celik-pembe-gunes.html" class="card-link">Pembe Taşlı Güneş Yüzük</a></h3>
+              <p class="card-text">Pembe zirkon taşlı güneş figürü ve taş dizili gövdeli, altın renk çelik yüzük.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 4,7 yıldız">★★★★★<span class="stars-off"></span></span> <span>4,7 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">150 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--link" data-tur="yuzuk" data-malzeme="celik" data-fiyat="140" data-sira="54">
+            <div class="card-img-top">
+              <img src="gorseller/yuzuk-celik-yaprak-sarmasik.jpg" alt="" width="600" height="600" loading="lazy">
+              <span class="mat-badge mat-badge--celik">Çelik</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Yüzük · Pembe zirkon taş detayı</span>
+              <h3 class="card-title"><a href="urunler/celik-yaprak-sarmasik.html" class="card-link">Pembe Yapraklı Sarmaşık Yüzük</a></h3>
+              <p class="card-text">Pembe markiz taşlı, yaprak dalı formunda açık uçlu altın renk çelik yüzük.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 5,0 yıldız">★★★★★<span class="stars-off"></span></span> <span>5,0 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">140 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--link" data-tur="yuzuk" data-malzeme="celik" data-fiyat="135" data-sira="55">
+            <div class="card-img-top">
+              <img src="gorseller/yuzuk-celik-mavi-yaprak.jpg" alt="" width="600" height="600" loading="lazy">
+              <span class="mat-badge mat-badge--celik">Çelik</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Yüzük · Mavi taş, mineli yaprak</span>
+              <h3 class="card-title"><a href="urunler/celik-mavi-yaprak.html" class="card-link">Mavi Taşlı Yaprak Figürlü Yüzük</a></h3>
+              <p class="card-text">Yuvarlak mavi taş ve koyu mineli yaprak detaylı, gümüş renk çelik yüzük.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 4,7 yıldız">★★★★★<span class="stars-off"></span></span> <span>4,7 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">135 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--link" data-tur="yuzuk" data-malzeme="celik" data-fiyat="155" data-sira="56">
+            <div class="card-img-top">
+              <img src="gorseller/yuzuk-celik-lacivert-gunes.jpg" alt="" width="600" height="600" loading="lazy">
+              <span class="mat-badge mat-badge--celik">Çelik</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Yüzük · Lacivert zirkon taş detayı</span>
+              <h3 class="card-title"><a href="urunler/celik-lacivert-gunes.html" class="card-link">Lacivert Taşlı Güneş Yüzük</a></h3>
+              <p class="card-text">Ortasında lacivert taş, ışınlarında zirkon taşlar ve lacivert taş dizili gövdeli güneş yüzük.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 4,7 yıldız">★★★★★<span class="stars-off"></span></span> <span>4,7 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">155 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--link" data-tur="yuzuk" data-malzeme="celik" data-fiyat="170" data-sira="57">
+            <div class="card-img-top">
+              <img src="gorseller/yuzuk-celik-vintage-opal-donen.jpg" alt="" width="600" height="600" loading="lazy">
+              <span class="mat-badge mat-badge--celik">Çelik</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Yüzük · Pembe opal taş, zirkon</span>
+              <h3 class="card-title"><a href="urunler/celik-vintage-opal-donen.html" class="card-link">Vintage Pembe Opal Taşlı Güneş Dönen Yüzük</a></h3>
+              <p class="card-text">Pembe opal taşlı, hareket eden (dönen) güneş başlıklı vintage çelik yüzük.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 5,0 yıldız">★★★★★<span class="stars-off"></span></span> <span>5,0 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">170 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--link" data-tur="yuzuk" data-malzeme="celik" data-fiyat="140" data-sira="58">
+            <div class="card-img-top">
+              <img src="gorseller/yuzuk-celik-sade-opal-gunes.jpg" alt="" width="600" height="600" loading="lazy">
+              <span class="mat-badge mat-badge--celik">Çelik</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Yüzük · Pembe opal taş</span>
+              <h3 class="card-title"><a href="urunler/celik-sade-opal-gunes.html" class="card-link">Sade Pembe Opal Güneş Yüzük</a></h3>
+              <p class="card-text">Pembe opal taş ve dalgalı altın ışınlı, sade güneş yüzük.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 4,7 yıldız">★★★★★<span class="stars-off"></span></span> <span>4,7 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">140 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--link" data-tur="yuzuk" data-malzeme="celik" data-fiyat="155" data-sira="59">
+            <div class="card-img-top">
+              <img src="gorseller/yuzuk-celik-sedef-cicek-kelebek.jpg" alt="" width="600" height="600" loading="lazy">
+              <span class="mat-badge mat-badge--celik">Çelik</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Yüzük · Sedef, zirkon taş</span>
+              <h3 class="card-title"><a href="urunler/celik-sedef-cicek-kelebek.html" class="card-link">Sedef Çiçekli Kelebek Yüzük</a></h3>
+              <p class="card-text">Sedef çiçek, mavi taşlı kelebek ve pembe taş detaylı, açık uçlu altın renk çelik yüzük.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 5,0 yıldız">★★★★★<span class="stars-off"></span></span> <span>5,0 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">155 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--link" data-tur="yuzuk" data-malzeme="celik" data-fiyat="150" data-sira="60">
+            <div class="card-img-top">
+              <img src="gorseller/yuzuk-celik-incili-kalp.jpg" alt="" width="600" height="600" loading="lazy">
+              <span class="mat-badge mat-badge--celik">Çelik</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Yüzük · Zirkon taş, inci</span>
+              <h3 class="card-title"><a href="urunler/celik-incili-kalp.html" class="card-link">İncili Kalp Taşlı Yüzük</a></h3>
+              <p class="card-text">Kalp kesim zirkon taş ve iki yanında incilerle süslü zarif altın renk çelik yüzük.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 4,7 yıldız">★★★★★<span class="stars-off"></span></span> <span>4,7 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">150 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--link" data-tur="bileklik" data-malzeme="dogal-tas" data-fiyat="145" data-sira="61">
+            <div class="card-img-top">
+              <img src="bileklik-aura-kuvars.jpg" alt="" width="600" height="600" loading="lazy" style="object-position: center 88%;">
+              <span class="mat-badge mat-badge--dogal-tas">Doğal Taş</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Bileklik · Pembe kuvars</span>
+              <h3 class="card-title"><a href="urunler/aura-kuvars.html" class="card-link">Aura Kuvars Bileklik</a></h3>
+              <p class="card-text">Koşulsuz sevgiyi temsil eden doğal pembe kuvars taşlarıyla zarif tasarım.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 4,7 yıldız">★★★★★<span class="stars-off"></span></span> <span>4,7 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">145 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--link" data-tur="bileklik" data-malzeme="dogal-tas" data-fiyat="210" data-sira="62">
+            <div class="card-img-top">
+              <img src="gorseller/bileklik-ametist-kuvars-iri.jpg" alt="" width="600" height="600" loading="lazy">
+              <span class="mat-badge mat-badge--dogal-tas">Doğal Taş</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Bileklik · Ametist, kristal kuvars</span>
+              <h3 class="card-title"><a href="urunler/ametist-kuvars-iri.html" class="card-link">İri Ametist ve Kristal Kuvars Bileklik</a></h3>
+              <p class="card-text">Fasetalı iri ametist ve şeffaf kristal kuvars taşlarından, bakır rengi ara boncuklu lastikli bileklik.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 4,7 yıldız">★★★★★<span class="stars-off"></span></span> <span>4,7 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">210 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--link" data-tur="bileklik" data-malzeme="dogal-tas" data-fiyat="190" data-sira="63">
+            <div class="card-img-top">
+              <img src="gorseller/bileklik-turmalin.jpg" alt="" width="600" height="600" loading="lazy">
+              <span class="mat-badge mat-badge--dogal-tas">Doğal Taş</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Bileklik · Turmalin</span>
+              <h3 class="card-title"><a href="urunler/turmalin.html" class="card-link">Pembe Turmalin Bileklik</a></h3>
+              <p class="card-text">Pembe, mor, yeşil ve krem tonlarında yuvarlak turmalin boncuklu, altın rengi detaylı bileklik.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 4,7 yıldız">★★★★★<span class="stars-off"></span></span> <span>4,7 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">190 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--link" data-tur="bileklik" data-malzeme="dogal-tas" data-fiyat="220" data-sira="64">
+            <div class="card-img-top">
+              <img src="gorseller/bileklik-rodonit-iri.jpg" alt="" width="600" height="600" loading="lazy">
+              <span class="mat-badge mat-badge--dogal-tas">Doğal Taş</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Bileklik · Rodonit</span>
+              <h3 class="card-title"><a href="urunler/rodonit-iri.html" class="card-link">İri Rodonit ve Karışık Taş Bileklik</a></h3>
+              <p class="card-text">İri fasetalı rodonit, yeşil akik, jasper ve ham kuvars taşlarından iddialı bileklik.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 5,0 yıldız">★★★★★<span class="stars-off"></span></span> <span>5,0 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">220 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--link" data-tur="bileklik" data-malzeme="dogal-tas" data-fiyat="150" data-sira="65">
+            <div class="card-img-top">
+              <img src="gorseller/bileklik-sitrin-yesim.jpg" alt="" width="600" height="600" loading="lazy">
+              <span class="mat-badge mat-badge--dogal-tas">Doğal Taş</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Bileklik · Sitrin</span>
+              <h3 class="card-title"><a href="urunler/sitrin-yesim.html" class="card-link">Sitrin ve Yeşim Kırık Taş Bileklik</a></h3>
+              <p class="card-text">Açık sarı sitrin kırık taşlar ve yuvarlak yeşil yeşim boncuklarla, uzatma zincirli bileklik.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 4,7 yıldız">★★★★★<span class="stars-off"></span></span> <span>4,7 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">150 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--link" data-tur="bileklik" data-malzeme="dogal-tas" data-fiyat="195" data-sira="66">
+            <div class="card-img-top">
+              <img src="gorseller/bileklik-prehnit.jpg" alt="" width="600" height="600" loading="lazy">
+              <span class="mat-badge mat-badge--dogal-tas">Doğal Taş</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Bileklik · Prehnit</span>
+              <h3 class="card-title"><a href="urunler/prehnit-cift-sira.html" class="card-link">Prehnit Çift Sıra Yaprak Bileklik</a></h3>
+              <p class="card-text">Fasetalı yeşil prehnit boncuklardan çift sıra, T kilitli ve yaprak sallantılı bileklik.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 4,7 yıldız">★★★★★<span class="stars-off"></span></span> <span>4,7 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">195 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--link" data-tur="bileklik" data-malzeme="dogal-tas" data-fiyat="145" data-sira="67">
+            <div class="card-img-top">
+              <img src="gorseller/bileklik-florit.jpg" alt="" width="600" height="600" loading="lazy">
+              <span class="mat-badge mat-badge--dogal-tas">Doğal Taş</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Bileklik · Florit</span>
+              <h3 class="card-title"><a href="urunler/florit.html" class="card-link">Gökkuşağı Florit Bileklik</a></h3>
+              <p class="card-text">Yeşilden maviye, liladan mora renk geçişli florit kırık taşlardan altın rengi boncuklu bileklik.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 4,7 yıldız">★★★★★<span class="stars-off"></span></span> <span>4,7 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">145 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--link" data-tur="bileklik" data-malzeme="dogal-tas" data-fiyat="155" data-sira="68">
+            <div class="card-img-top">
+              <img src="gorseller/bileklik-cilek-kuvars-inci.jpg" alt="" width="600" height="600" loading="lazy">
+              <span class="mat-badge mat-badge--dogal-tas">Doğal Taş</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Bileklik · Çilek kuvars, tatlı su incisi</span>
+              <h3 class="card-title"><a href="urunler/cilek-kuvars-inci.html" class="card-link">Çilek Kuvars ve İnci Bileklik</a></h3>
+              <p class="card-text">Pembe çilek kuvars kırık taşlar ve tatlı su incileriyle romantik bileklik.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 4,7 yıldız">★★★★★<span class="stars-off"></span></span> <span>4,7 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">155 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--link" data-tur="bileklik" data-malzeme="dogal-tas" data-fiyat="155" data-sira="69">
+            <div class="card-img-top">
+              <img src="gorseller/bileklik-ametist-inci.jpg" alt="" width="600" height="600" loading="lazy">
+              <span class="mat-badge mat-badge--dogal-tas">Doğal Taş</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Bileklik · Ametist</span>
+              <h3 class="card-title"><a href="urunler/ametist-inci.html" class="card-link">Ametist ve İnci Bileklik</a></h3>
+              <p class="card-text">Mor ametist kırık taşlar, inci ve altın rengi boncuklarla zarif bileklik.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 5,0 yıldız">★★★★★<span class="stars-off"></span></span> <span>5,0 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">155 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--link" data-tur="bileklik" data-malzeme="dogal-tas" data-fiyat="135" data-sira="70">
+            <div class="card-img-top">
+              <img src="gorseller/bileklik-sodalit.jpg" alt="" width="600" height="600" loading="lazy">
+              <span class="mat-badge mat-badge--dogal-tas">Doğal Taş</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Bileklik · Sodalit</span>
+              <h3 class="card-title"><a href="urunler/sodalit.html" class="card-link">Sodalit Kırık Taş Bileklik</a></h3>
+              <p class="card-text">Lacivert ve beyaz damarlı sodalit kırık taşlardan, altın rengi boncuklu sade bileklik.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 5,0 yıldız">★★★★★<span class="stars-off"></span></span> <span>5,0 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">135 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--link" data-tur="bileklik" data-malzeme="celik" data-fiyat="175" data-sira="71">
+            <div class="card-img-top">
+              <img src="gorseller/bileklik-celik-sakura.jpg" alt="" width="600" height="600" loading="lazy">
+              <span class="mat-badge mat-badge--celik">Çelik</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Bileklik · Pembe zirkon taş detayı</span>
+              <h3 class="card-title"><a href="urunler/celik-sakura-bileklik.html" class="card-link">Pembe Taşlı Sakura Çiçeği Çelik Bileklik</a></h3>
+              <p class="card-text">Pembe zirkon taşlı sakura çiçekleri ve yaprak detaylı, altın renk çelik bileklik.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 5,0 yıldız">★★★★★<span class="stars-off"></span></span> <span>5,0 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">175 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--link" data-tur="bileklik" data-malzeme="celik" data-fiyat="180" data-sira="72">
+            <div class="card-img-top">
+              <img src="gorseller/bileklik-celik-gumus-mor-kalp.jpg" alt="" width="600" height="600" loading="lazy">
+              <span class="mat-badge mat-badge--celik">Çelik</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Bileklik · Mor zirkon taş detayı</span>
+              <h3 class="card-title"><a href="urunler/celik-gumus-mor-kalp.html" class="card-link">Gümüş Rengi Mor Kalp Taç Bileklik</a></h3>
+              <p class="card-text">Taçlı mor kalp taşı ve güneş formlu taş detaylarıyla gümüş renk çelik bileklik.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 4,7 yıldız">★★★★★<span class="stars-off"></span></span> <span>4,7 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">180 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--link" data-tur="bileklik" data-malzeme="celik" data-fiyat="180" data-sira="73">
+            <div class="card-img-top">
+              <img src="gorseller/bileklik-celik-altin-mor-kalp.jpg" alt="" width="600" height="600" loading="lazy">
+              <span class="mat-badge mat-badge--celik">Çelik</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Bileklik · Mor zirkon taş detayı</span>
+              <h3 class="card-title"><a href="urunler/celik-altin-mor-kalp.html" class="card-link">Altın Rengi Mor Kalp Taç Bileklik</a></h3>
+              <p class="card-text">Taçlı mor kalp taşı ve güneş motifleriyle altın renk çelik bileklik.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 5,0 yıldız">★★★★★<span class="stars-off"></span></span> <span>5,0 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">180 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--link" data-tur="bileklik" data-malzeme="celik" data-fiyat="165" data-sira="74">
+            <div class="card-img-top">
+              <img src="gorseller/bileklik-celik-kirmizi-yonca.jpg" alt="" width="600" height="600" loading="lazy">
+              <span class="mat-badge mat-badge--celik">Çelik</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Bileklik · Kırmızı zirkon taş detayı</span>
+              <h3 class="card-title"><a href="urunler/celik-kirmizi-yonca.html" class="card-link">Kırmızı Yonca Motifli Gold Bileklik</a></h3>
+              <p class="card-text">Kırmızı taşlı yonca çiçekleri ve yaprak detaylı, altın renk çelik bileklik.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 4,7 yıldız">★★★★★<span class="stars-off"></span></span> <span>4,7 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">165 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--link" data-tur="bileklik" data-malzeme="celik" data-fiyat="150" data-sira="75">
+            <div class="card-img-top">
+              <img src="gorseller/bileklik-celik-incili-kelebek.jpg" alt="" width="600" height="600" loading="lazy">
+              <span class="mat-badge mat-badge--celik">Çelik</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Bileklik · İnci, mineli kelebek</span>
+              <h3 class="card-title"><a href="urunler/celik-incili-kelebek.html" class="card-link">İncili Mavi Kelebek Bileklik</a></h3>
+              <p class="card-text">Mavi-lila mineli kelebek, inci dizisi ve altın renk kelebek figürlü bileklik.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 4,7 yıldız">★★★★★<span class="stars-off"></span></span> <span>4,7 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">150 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--link" data-tur="bileklik" data-malzeme="celik" data-fiyat="160" data-sira="76">
+            <div class="card-img-top">
+              <img src="gorseller/bileklik-celik-pembe-yesil-kelebek.jpg" alt="" width="600" height="600" loading="lazy">
+              <span class="mat-badge mat-badge--celik">Çelik</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Bileklik · Zirkon taş, mineli kelebek</span>
+              <h3 class="card-title"><a href="urunler/celik-pembe-yesil-kelebek.html" class="card-link">Pembe Yeşil Taşlı Kelebek Bileklik</a></h3>
+              <p class="card-text">Pembe-yeşil mineli kelebek ve zirkon taş dizisiyle altın renk çelik bileklik.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 4,7 yıldız">★★★★★<span class="stars-off"></span></span> <span>4,7 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">160 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--link" data-tur="bileklik" data-malzeme="celik" data-fiyat="150" data-sira="77">
+            <div class="card-img-top">
+              <img src="gorseller/bileklik-celik-gumus-incili-kelebek.jpg" alt="" width="600" height="600" loading="lazy">
+              <span class="mat-badge mat-badge--celik">Çelik</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Bileklik · İnci, mineli kelebek</span>
+              <h3 class="card-title"><a href="urunler/celik-gumus-incili-kelebek.html" class="card-link">Gümüş Rengi İncili Mavi Kelebek Bileklik</a></h3>
+              <p class="card-text">Mavi-lila mineli kelebek ve inci dizili, gümüş renk çelik bileklik.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 5,0 yıldız">★★★★★<span class="stars-off"></span></span> <span>5,0 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">150 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--link" data-tur="bileklik" data-malzeme="celik" data-fiyat="165" data-sira="78">
+            <div class="card-img-top">
+              <img src="gorseller/bileklik-celik-renkli-cicek.jpg" alt="" width="600" height="600" loading="lazy">
+              <span class="mat-badge mat-badge--celik">Çelik</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Bileklik · Renkli zirkon taş, inci</span>
+              <h3 class="card-title"><a href="urunler/celik-renkli-cicek.html" class="card-link">Renkli Çiçek Bileklik</a></h3>
+              <p class="card-text">Pembe, mavi ve lila taşlı çiçekler ve inci detaylı, altın renk çelik bileklik.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 5,0 yıldız">★★★★★<span class="stars-off"></span></span> <span>5,0 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">165 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--link" data-tur="bileklik" data-malzeme="celik" data-fiyat="170" data-sira="79">
+            <div class="card-img-top">
+              <img src="gorseller/bileklik-celik-sedef-cicek.jpg" alt="" width="600" height="600" loading="lazy">
+              <span class="mat-badge mat-badge--celik">Çelik</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Bileklik · Sedef, zirkon taş</span>
+              <h3 class="card-title"><a href="urunler/celik-sedef-cicek.html" class="card-link">Beyaz Sedef Çiçekli Ayarlanabilir Bileklik</a></h3>
+              <p class="card-text">Beyaz sedef çiçekler ve taşlı yaprak detaylı, ayarlanabilir altın renk bileklik.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 4,7 yıldız">★★★★★<span class="stars-off"></span></span> <span>4,7 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">170 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--link" data-tur="bileklik" data-malzeme="celik" data-fiyat="185" data-sira="80">
+            <div class="card-img-top">
+              <img src="gorseller/bileklik-celik-vintage-opal-gunes.jpg" alt="" width="600" height="600" loading="lazy">
+              <span class="mat-badge mat-badge--celik">Çelik</span>
+            </div>
+            <div class="card-body">
+              <span class="card-category">Bileklik · Pembe opal taş, zirkon</span>
+              <h3 class="card-title"><a href="urunler/celik-vintage-opal-gunes.html" class="card-link">Vintage Pembe Opal Taşlı Güneş Bileklik</a></h3>
+              <p class="card-text">Ortasında pembe opal taşlı güneş, etrafında zirkon taşlı çiçekler bulunan vintage çelik bileklik.</p>
+              <p class="card-rating"><span class="stars" role="img" aria-label="5 üzerinden 5,0 yıldız">★★★★★<span class="stars-off"></span></span> <span>5,0 (3 yorum)</span></p>
+              <div class="card-footer">
+                <span class="product-price">185 TL</span>
+                <span class="card-more" aria-hidden="true">İncele ›</span>
+              </div>
+            </div>
+          </article>
+        </div>
+        <p class="filter-empty" id="bos" hidden>Bu filtreye uygun ürün bulunamadı.</p>
+      </div>
+    </section>
+
+    <section class="section-gap categories collection-section" id="dogal-taslar" aria-labelledby="taslar-baslik">
+      <div class="container">
+        <h2 class="section-title" id="taslar-baslik">Doğal Taşlar</h2>
+        <div class="stone-grid">
+          <div class="stone-card">
+            <h3>Ametist</h3>
+            <p>Sakinlik ve zihin dinginliğiyle özdeşleştirilen mor kuvars türüdür.</p>
+            <p class="stone-used"><a href="urunler/luna-ametist.html">Luna Ametist Kolye</a>, <a href="urunler/ametist-inci-cicek.html">Ametist ve İnci Çiçek Kolye</a>, <a href="urunler/ametist-damla.html">Ametist Oval Damla Küpe</a>, <a href="urunler/ham-ametist.html">Ham Ametist Küpe</a>, <a href="urunler/ametist-oval-gumus.html">Ametist Oval Ayarlanabilir Yüzük</a>, <a href="urunler/ham-ametist-tel.html">Ham Ametist Tel Sarma Yüzük</a>, <a href="urunler/ametist-inci.html">Ametist ve İnci Bileklik</a></p>
+          </div>
+          <div class="stone-card">
+            <h3>Pembe kuvars</h3>
+            <p>Sevgi ve şefkat taşı olarak bilinir; yumuşak pembe tonu her stile uyum sağlar.</p>
+            <p class="stone-used"><a href="urunler/aura-kuvars.html">Aura Kuvars Bileklik</a></p>
+          </div>
+          <div class="stone-card">
+            <h3>Yeşim (jade)</h3>
+            <p>Uzak Doğu kültürlerinde şans ve uyumun simgesi olarak kabul edilir.</p>
+            <p class="stone-used"><a href="urunler/yesim-uclu-boncuk.html">Yeşim Üçlü Boncuk Küpe</a></p>
+          </div>
+          <div class="stone-card">
+            <h3>Turkuaz kristal</h3>
+            <p>Canlı turkuaz tonu ferahlığı ve yaz enerjisini çağrıştırır.</p>
+            <p class="stone-used"><a href="urunler/turkuaz-damla.html">Turkuaz Damla Çerçeveli Küpe</a></p>
+          </div>
+          <div class="stone-card">
+            <h3>Sodalit</h3>
+            <p>Derin mavi tonu ve beyaz damarlarıyla odaklanmanın simgesi kabul edilir.</p>
+            <p class="stone-used"><a href="urunler/sodalit.html">Sodalit Kırık Taş Bileklik</a></p>
+          </div>
+          <div class="stone-card">
+            <h3>Sitrin</h3>
+            <p>Bal ve güneş tonlarıyla neşe ve bolluk taşı olarak bilinir.</p>
+            <p class="stone-used"><a href="urunler/sitrin-oval.html">Sitrin Oval Vintage Küpe</a>, <a href="urunler/sitrin-kabason.html">Sitrin Kabaşon Dövme Yüzük</a>, <a href="urunler/sitrin-oval-faset.html">Sitrin Oval Fasetalı Yüzük</a>, <a href="urunler/sitrin-yesim.html">Sitrin ve Yeşim Kırık Taş Bileklik</a></p>
+          </div>
+          <div class="stone-card">
+            <h3>Aventurin</h3>
+            <p>İçindeki minik parıltılarıyla &#x27;şans taşı&#x27; olarak bilinir.</p>
+            <p class="stone-used"><a href="urunler/gaia-aventurin.html">Gaia Aventurin Küpe</a>, <a href="urunler/ham-aventurin-tel.html">Ham Aventurin Tel Sarma Yüzük</a></p>
+          </div>
+          <div class="stone-card">
+            <h3>Ay taşı</h3>
+            <p>Işıkta yüzeyinde mavi bir parıltı (adularesans) oluşur; dişil enerjinin simgesidir.</p>
+            <p class="stone-used"><a href="urunler/aytasi-damla.html">Ay Taşı Damla Ayarlanabilir Yüzük</a></p>
+          </div>
+          <div class="stone-card">
+            <h3>Akuamarin</h3>
+            <p>Adını deniz suyundan alır; sakinlik ve cesaretle ilişkilendirilir.</p>
+            <p class="stone-used"><a href="urunler/akuamarin-gunes.html">Akuamarin Güneş Kolye</a>, <a href="urunler/akuamarin-markiz.html">Akuamarin Markiz Kolye</a></p>
+          </div>
+          <div class="stone-card">
+            <h3>Kaplan gözü</h3>
+            <p>Işıkta hareket eden altın damarlarıyla güç ve özgüvenin simgesidir.</p>
+            <p class="stone-used"><a href="urunler/kaplan-gozu-cift-sira.html">Kaplan Gözü Çift Sıra Kolye</a>, <a href="urunler/kaplan-gozu-tel-sarma.html">Kaplan Gözü Tel Sarma Kolye</a>, <a href="urunler/kaplan-gozu-bronz.html">Kaplan Gözü Bronz Damla Küpe</a>, <a href="urunler/kaplan-gozu-rose.html">Kaplan Gözü Rose Ayarlanabilir Yüzük</a></p>
+          </div>
+          <div class="stone-card">
+            <h3>Garnet (lal taşı)</h3>
+            <p>Koyu kırmızı tonuyla tutku ve enerjinin taşı olarak bilinir.</p>
+            <p class="stone-used"><a href="urunler/garnet-oval.html">Garnet Oval Ayarlanabilir Yüzük</a></p>
+          </div>
+          <div class="stone-card">
+            <h3>Ametist, turkuaz</h3>
+            <p>Ametist sakinlik ve huzurun, turkuaz ise koruma ve iletişimin taşı olarak bilinir. Mor ve turkuazın birlikteliği bohem takıların en sevilen renk uyumudur.</p>
+            <p class="stone-used"><a href="urunler/ametist-turkuaz.html">Ametist ve Turkuaz Sallantılı Küpe</a></p>
+          </div>
+          <div class="stone-card">
+            <h3>Sodalit, akuamarin</h3>
+            <p>Sodalit lacivert tonu ve beyaz damarlarıyla zihinsel dinginliği, akuamarin ise denizcilerin şans taşı olarak sakinliği simgeler. İkisi bir arada denizin tüm mavilerini taşır.</p>
+            <p class="stone-used"><a href="urunler/sodalit-akuamarin-halka.html">Deniz Esintisi Sodalit ve Akuamarin Halka Küpe</a></p>
+          </div>
+          <div class="stone-card">
+            <h3>Amazonit, aventurin</h3>
+            <p>Amazonit &#x27;cesaret taşı&#x27; olarak bilinir ve sakinleştirici turkuaz tonlarıyla öne çıkar. Yanındaki aventurin ise şans ve bereketi simgeler.</p>
+            <p class="stone-used"><a href="urunler/amazonit-damla.html">Amazonit ve Aventurin Damla Küpe</a></p>
+          </div>
+          <div class="stone-card">
+            <h3>Yosun akik</h3>
+            <p>Yosun akik, içindeki yosun ve dal benzeri desenlerle doğayla bağın taşı sayılır. Her taşın deseni benzersizdir; yeşil akikle birlikte toprak tonlarının en doğal hali.</p>
+            <p class="stone-used"><a href="urunler/yosun-akik-bronz.html">Yosun Akik Bronz Küpe</a></p>
+          </div>
+          <div class="stone-card">
+            <h3>Labradorit</h3>
+            <p>Labradorit, ışığı farklı açılardan kırarak mavi, yeşil ve altın parıltılar verir. Kuzey ışıklarını içinde taşıdığına inanılan, sezginin ve korumanın taşıdır.</p>
+            <p class="stone-used"><a href="urunler/labradorit-oval.html">Labradorit Oval Küpe</a></p>
+          </div>
+          <div class="stone-card">
+            <h3>Ametist, kristal kuvars</h3>
+            <p>Ametist huzur ve sezginin, kristal kuvars ise arınma ve berraklığın taşı olarak bilinir. Kristal kuvarsın diğer taşların etkisini güçlendirdiğine inanılır.</p>
+            <p class="stone-used"><a href="urunler/ametist-kuvars-iri.html">İri Ametist ve Kristal Kuvars Bileklik</a></p>
+          </div>
+          <div class="stone-card">
+            <h3>Turmalin</h3>
+            <p>Turmalin, tek bir taşta birden çok renk barındırabilen nadir minerallerdendir. Pembe turmalin sevgi ve şefkatle, koruyucu enerjisiyle anılır.</p>
+            <p class="stone-used"><a href="urunler/pembe-turmalin-vintage.html">Pembe Turmalin Vintage Yüzük</a>, <a href="urunler/turmalin.html">Pembe Turmalin Bileklik</a></p>
+          </div>
+          <div class="stone-card">
+            <h3>Rodonit</h3>
+            <p>Rodonit, gül pembesi zemini ve siyah damarlarıyla duygusal dengenin ve kendini sevmenin taşı olarak bilinir.</p>
+            <p class="stone-used"><a href="urunler/rodonit-oval.html">Rodonit Oval Kolye</a>, <a href="urunler/rodonit-iri.html">İri Rodonit ve Karışık Taş Bileklik</a></p>
+          </div>
+          <div class="stone-card">
+            <h3>Prehnit</h3>
+            <p>Prehnit, açık yeşil tonu ve içindeki siyah epidot iğneleriyle tanınır. Huzur, sabır ve doğayla bağın taşı sayılır.</p>
+            <p class="stone-used"><a href="urunler/prehnit-cift-sira.html">Prehnit Çift Sıra Yaprak Bileklik</a></p>
+          </div>
+          <div class="stone-card">
+            <h3>Florit</h3>
+            <p>Florit, tek bir taşta yeşil, mavi ve mor tonları bir arada barındırır. Odaklanma ve zihinsel düzenin taşı olarak bilinir.</p>
+            <p class="stone-used"><a href="urunler/florit.html">Gökkuşağı Florit Bileklik</a></p>
+          </div>
+          <div class="stone-card">
+            <h3>Çilek kuvars, tatlı su incisi</h3>
+            <p>Çilek kuvars, içindeki kırmızı mineral parıltılarıyla sevgi ve neşenin taşı sayılır. Tatlı su incisi ise saflık ve zarafeti simgeler.</p>
+            <p class="stone-used"><a href="urunler/cilek-kuvars-inci.html">Çilek Kuvars ve İnci Bileklik</a></p>
+          </div>
+          <div class="stone-card">
+            <h3>Kedigözü</h3>
+            <p>Kedigözü, ışığı ipeksi bir çizgi halinde yansıtan dokusuyla bilinir. Koruma ve sezginin taşı olarak anılır.</p>
+            <p class="stone-used"><a href="urunler/yesil-kedigozu-yildiz.html">Yeşil Kedigözü Yıldız Kolye</a></p>
+          </div>
+          <div class="stone-card">
+            <h3>Sarı jasper</h3>
+            <p>Sarı jasper, sıcak bal tonlarıyla güneşin enerjisini taşıdığına inanılan, güven ve neşe veren bir taştır.</p>
+            <p class="stone-used"><a href="urunler/sari-jasper-gunes.html">Sarı Jasper Güneş Kolye</a></p>
+          </div>
+          <div class="stone-card">
+            <h3>Karnelyan</h3>
+            <p>Karnelyan, canlı turuncu-kırmızı tonuyla cesaret, enerji ve yaratıcılığın taşı olarak bilinir. Antik çağlardan beri tılsım olarak kullanılır.</p>
+            <p class="stone-used"><a href="urunler/karnelyan-oval.html">Karnelyan Oval Kolye</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <p class="footer-brand">ArtIsis Accessories</p>
+        <p>El yapımı, doğal taş ve çelik takılar. Öğrenci dostu fiyatlarla.</p>
+      </div>
+      <div class="footer-col">
+        <h2 class="footer-title">İletişim</h2>
+        <ul class="footer-list">
+          <li><span aria-hidden="true">✉</span> <a href="mailto:artisisi@gmail.com">artisisi@gmail.com</a></li>
+          <li><span aria-hidden="true">☎</span> <a href="tel:+905526514641">0552 651 46 41</a></li>
+          <li><span aria-hidden="true">✆</span> <a href="https://wa.me/905526514641" target="_blank" rel="noopener">WhatsApp ile yaz</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2 class="footer-title">Sayfalar</h2>
+        <ul class="footer-list">
+          <li><a href="koleksiyon.html">Koleksiyon</a></li>
+          <li><a href="burclar.html">Burcuna Özel</a></li>
+          <li><a href="siparis.html">Sipariş Ver</a></li>
+          <li><a href="hakkimizda.html">Hakkımızda</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 ArtIsis Accessories — YBS215 Projesi</p>
+      <p>Ceren Özgür • Alanur Doğan • Hiranur Güçlü</p>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sipariş Ver | ArtIsis Accessories</title>
+  <meta name="description" content="ArtIsis Accessories sipariş formu: ürünlerini seç, bilgilerini gir, WhatsApp veya e-posta ile gönder.">
+  <meta name="theme-color" content="#4a2559">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="favicon.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+  <script src="js/urunler.js" defer></script>
+  <script src="js/siparis.js" defer></script>
+</head>
+<body>
+
+  <!-- Klavye ve ekran okuyucu kullanıcıları için: menüyü atlayıp içeriğe geç -->
+  <a href="#icerik" class="skip-link">İçeriğe geç</a>
+
+  <!-- Header ve Navbar -->
+  <header>
+    <div class="container">
+      <nav class="navbar" aria-label="Ana menü">
+        <a href="index.html" class="logo-link">
+          <!-- Yanında "ArtIsis" yazısı olduğu için alt boş: ekran okuyucu iki kez okumasın -->
+          <img src="logo.png" alt="" width="48" height="48">
+          <span class="brand-text">ArtIsis</span>
+        </a>
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link">Ana Sayfa</a></li>
+          <li><a href="koleksiyon.html" class="nav-link">Koleksiyon</a></li>
+          <li><a href="burclar.html" class="nav-link">Burcuna Özel</a></li>
+          <li><a href="siparis.html" class="nav-link active" aria-current="page">Sipariş Ver</a></li>
+          <li><a href="hakkimizda.html" class="nav-link">Hakkımızda</a></li>
+          <li><a href="iletisim.html" class="nav-link">İletişim</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="icerik">
+
+    <section class="page-head">
+      <div class="container">
+        <h1>Sipariş Ver</h1>
+        <p>Ürünlerini sepete ekle, bilgilerini doldur; siparişin WhatsApp veya e-posta ile bize ulaşsın. Onay için seninle iletişime geçeceğiz.</p>
+      </div>
+    </section>
+
+    <section class="section-gap" aria-label="Sipariş formu">
+      <div class="container">
+        <noscript><p class="notice">Sipariş formu için tarayıcında JavaScript açık olmalı. Dilersen siparişini doğrudan <a href="mailto:artisisi@gmail.com">artisisi@gmail.com</a> adresine yazabilir ya da <a href="tel:+905526514641">0552 651 46 41</a> numarasını arayabilirsin.</p></noscript>
+
+        <div class="order-layout">
+          <form class="order-form" id="siparis-formu" novalidate>
+
+            <fieldset class="form-card">
+              <legend>1. Ürün seç</legend>
+              <div class="form-row form-row--product">
+                <label>Ürün
+                  <select id="urun-sec">
+                <optgroup label="Doğal Taş Kolyeler"><option value="luna-ametist">Luna Ametist Kolye — 180 TL</option><option value="ametist-inci-cicek">Ametist ve İnci Çiçek Kolye — 220 TL</option><option value="akuamarin-gunes">Akuamarin Güneş Kolye — 230 TL</option><option value="yesil-kedigozu-yildiz">Yeşil Kedigözü Yıldız Kolye — 175 TL</option><option value="sari-jasper-gunes">Sarı Jasper Güneş Kolye — 210 TL</option><option value="kaplan-gozu-cift-sira">Kaplan Gözü Çift Sıra Kolye — 240 TL</option><option value="kaplan-gozu-tel-sarma">Kaplan Gözü Tel Sarma Kolye — 195 TL</option><option value="karnelyan-oval">Karnelyan Oval Kolye — 210 TL</option><option value="rodonit-oval">Rodonit Oval Kolye — 200 TL</option><option value="akuamarin-markiz">Akuamarin Markiz Kolye — 165 TL</option></optgroup>
+                <optgroup label="Doğal Taş Küpeler"><option value="gaia-aventurin">Gaia Aventurin Küpe — 130 TL</option><option value="ametist-damla">Ametist Oval Damla Küpe — 140 TL</option><option value="amazonit-damla">Amazonit ve Aventurin Damla Küpe — 185 TL</option><option value="labradorit-oval">Labradorit Oval Küpe — 145 TL</option><option value="kaplan-gozu-bronz">Kaplan Gözü Bronz Damla Küpe — 120 TL</option><option value="sitrin-oval">Sitrin Oval Vintage Küpe — 160 TL</option><option value="ametist-turkuaz">Ametist ve Turkuaz Sallantılı Küpe — 145 TL</option><option value="turkuaz-damla">Turkuaz Damla Çerçeveli Küpe — 165 TL</option><option value="sodalit-akuamarin-halka">Deniz Esintisi Sodalit ve Akuamarin Halka Küpe — 170 TL</option><option value="yesim-uclu-boncuk">Yeşim Üçlü Boncuk Küpe — 135 TL</option><option value="yosun-akik-bronz">Yosun Akik Bronz Küpe — 120 TL</option><option value="ham-ametist">Ham Ametist Küpe — 130 TL</option></optgroup>
+                <optgroup label="Doğal Taş Yüzükler"><option value="ametist-oval-gumus">Ametist Oval Ayarlanabilir Yüzük — 150 TL</option><option value="sitrin-kabason">Sitrin Kabaşon Dövme Yüzük — 210 TL</option><option value="ham-ametist-tel">Ham Ametist Tel Sarma Yüzük — 140 TL</option><option value="ham-aventurin-tel">Ham Aventurin Tel Sarma Yüzük — 140 TL</option><option value="sitrin-oval-faset">Sitrin Oval Fasetalı Yüzük — 195 TL</option><option value="kaplan-gozu-rose">Kaplan Gözü Rose Ayarlanabilir Yüzük — 150 TL</option><option value="garnet-oval">Garnet Oval Ayarlanabilir Yüzük — 160 TL</option><option value="aytasi-damla">Ay Taşı Damla Ayarlanabilir Yüzük — 150 TL</option><option value="pembe-turmalin-vintage">Pembe Turmalin Vintage Yüzük — 185 TL</option></optgroup>
+                <optgroup label="Doğal Taş Bileklikler"><option value="aura-kuvars">Aura Kuvars Bileklik — 145 TL</option><option value="ametist-kuvars-iri">İri Ametist ve Kristal Kuvars Bileklik — 210 TL</option><option value="turmalin">Pembe Turmalin Bileklik — 190 TL</option><option value="rodonit-iri">İri Rodonit ve Karışık Taş Bileklik — 220 TL</option><option value="sitrin-yesim">Sitrin ve Yeşim Kırık Taş Bileklik — 150 TL</option><option value="prehnit-cift-sira">Prehnit Çift Sıra Yaprak Bileklik — 195 TL</option><option value="florit">Gökkuşağı Florit Bileklik — 145 TL</option><option value="cilek-kuvars-inci">Çilek Kuvars ve İnci Bileklik — 155 TL</option><option value="ametist-inci">Ametist ve İnci Bileklik — 155 TL</option><option value="sodalit">Sodalit Kırık Taş Bileklik — 135 TL</option></optgroup>
+                <optgroup label="Çelik Kolyeler"><option value="celik-ay-baykus">Ay ve Baykuş Çelik Kolye — 165 TL</option><option value="celik-sakura-kolye">Pembe Sakura Çiçeği Çelik Kolye — 160 TL</option><option value="celik-spiral-gunes">Zirkon Taşlı Spiral Güneş Çelik Kolye — 170 TL</option><option value="celik-lilyum">Pembe Zirkon Taşlı Lilyum Çelik Kolye — 170 TL</option><option value="celik-kelebek">Beyaz Saten Mineli Üç Kelebek Çelik Kolye — 180 TL</option><option value="celik-zirkon-gunes">Zirkon Taşlı Güneş Çelik Kolye — 160 TL</option><option value="celik-altin-lilyum">Altın Rengi Lilyum Çelik Kolye — 150 TL</option><option value="celik-pembe-tomurcuk-lilyum">Pembe Tomurcuklu Lilyum Çelik Kolye — 165 TL</option><option value="celik-mavi-lilyum">Mavi Lilyum Çelik Kolye — 165 TL</option><option value="celik-rapunzel-lilyum">Sarmaşık Detaylı Rapunzel Pembe Lilyum Kolye — 190 TL</option></optgroup>
+                <optgroup label="Çelik Küpeler"><option value="celik-opal-gunes-kupe">Vintage Pembe Opal Taşlı Güneş Küpe — 150 TL</option><option value="celik-sakura-kupe">Vintage Sakura Çiçeği Sallantılı Küpe — 140 TL</option><option value="celik-yesil-cicek-kupe">Yeşil Çiçek ve İnci Detaylı Küpe — 155 TL</option><option value="celik-beyaz-cicek-kupe">Beyaz Çiçek ve Damla İnci Detaylı Küpe — 155 TL</option><option value="celik-melek-kanadi-kupe">Taşlı Melek Kanadı ve İnci Görünümlü Damla Küpe — 165 TL</option><option value="celik-beyaz-gul-kupe">Vintage Beyaz Gül Tasarım Renkli Küpe — 160 TL</option><option value="celik-inci-cicek-kupe">Vintage İnci Çiçek Küpe — 130 TL</option><option value="celik-kalp-kelebek-kupe">Zirkon Taşlı Kalp ve Kelebek Detaylı Sallantılı Küpe — 170 TL</option><option value="celik-kus-inci-kupe">Kuş ve İnci Detaylı Sallantılı Küpe — 165 TL</option><option value="celik-mavi-mor-cicek-kupe">Mavi ve Mor Çiçekli Sallantılı Küpe — 160 TL</option></optgroup>
+                <optgroup label="Çelik Yüzükler"><option value="celik-sakura-yuzuk">Mavi-Yeşil Taşlı Sakura Çiçeği Yüzük — 145 TL</option><option value="celik-opal-gunes">Pembe Opal Taşlı Güneş Yüzük — 160 TL</option><option value="celik-pembe-gunes">Pembe Taşlı Güneş Yüzük — 150 TL</option><option value="celik-yaprak-sarmasik">Pembe Yapraklı Sarmaşık Yüzük — 140 TL</option><option value="celik-mavi-yaprak">Mavi Taşlı Yaprak Figürlü Yüzük — 135 TL</option><option value="celik-lacivert-gunes">Lacivert Taşlı Güneş Yüzük — 155 TL</option><option value="celik-vintage-opal-donen">Vintage Pembe Opal Taşlı Güneş Dönen Yüzük — 170 TL</option><option value="celik-sade-opal-gunes">Sade Pembe Opal Güneş Yüzük — 140 TL</option><option value="celik-sedef-cicek-kelebek">Sedef Çiçekli Kelebek Yüzük — 155 TL</option><option value="celik-incili-kalp">İncili Kalp Taşlı Yüzük — 150 TL</option></optgroup>
+                <optgroup label="Çelik Bileklikler"><option value="celik-sakura-bileklik">Pembe Taşlı Sakura Çiçeği Çelik Bileklik — 175 TL</option><option value="celik-gumus-mor-kalp">Gümüş Rengi Mor Kalp Taç Bileklik — 180 TL</option><option value="celik-altin-mor-kalp">Altın Rengi Mor Kalp Taç Bileklik — 180 TL</option><option value="celik-kirmizi-yonca">Kırmızı Yonca Motifli Gold Bileklik — 165 TL</option><option value="celik-incili-kelebek">İncili Mavi Kelebek Bileklik — 150 TL</option><option value="celik-pembe-yesil-kelebek">Pembe Yeşil Taşlı Kelebek Bileklik — 160 TL</option><option value="celik-gumus-incili-kelebek">Gümüş Rengi İncili Mavi Kelebek Bileklik — 150 TL</option><option value="celik-renkli-cicek">Renkli Çiçek Bileklik — 165 TL</option><option value="celik-sedef-cicek">Beyaz Sedef Çiçekli Ayarlanabilir Bileklik — 170 TL</option><option value="celik-vintage-opal-gunes">Vintage Pembe Opal Taşlı Güneş Bileklik — 185 TL</option></optgroup>
+                  </select>
+                </label>
+                <label class="qty">Adet
+                  <input type="number" id="adet" min="1" max="20" value="1">
+                </label>
+              </div>
+              <label>Ölçü / not <span class="hint">(isteğe bağlı, ör. yüzük numarası)</span>
+                <input type="text" id="urun-not" maxlength="80" placeholder="Örn. 17 numara">
+              </label>
+              <button type="button" class="btn-outline" id="sepete-ekle">+ Sepete Ekle</button>
+            </fieldset>
+
+            <fieldset class="form-card">
+              <legend>2. Bilgilerin</legend>
+              <div class="form-row">
+                <label>Ad Soyad *<input type="text" name="ad" required autocomplete="name"></label>
+                <label>Telefon *<input type="tel" name="telefon" required autocomplete="tel" placeholder="05xx xxx xx xx"></label>
+              </div>
+              <label>E-posta<input type="email" name="eposta" autocomplete="email"></label>
+              <div class="form-row">
+                <label>İl *<input type="text" name="il" required autocomplete="address-level1"></label>
+                <label>İlçe *<input type="text" name="ilce" required autocomplete="address-level2"></label>
+              </div>
+              <label>Açık adres *<textarea name="adres" rows="3" required autocomplete="street-address"></textarea></label>
+            </fieldset>
+
+            <fieldset class="form-card">
+              <legend>3. Ödeme</legend>
+              <div class="pill-row">
+                <label class="pill"><input type="radio" name="odeme" value="Havale / EFT" checked><span>Havale / EFT</span></label>
+                <label class="pill"><input type="radio" name="odeme" value="Kapıda ödeme"><span>Kapıda ödeme</span></label>
+              </div>
+              <label>Sipariş notu<textarea name="not" rows="2" placeholder="Hediye paketi, not kartına yazılacak mesaj vb."></textarea></label>
+              <label class="check"><input type="checkbox" name="onay" required> Bilgilerimin sipariş için kullanılmasını onaylıyorum. *</label>
+            </fieldset>
+
+            <p class="form-error" id="form-hata" role="alert" hidden></p>
+            <div class="order-actions">
+              <button type="submit" class="btn-cta" data-kanal="whatsapp">Siparişi WhatsApp ile Gönder</button>
+              <button type="submit" class="btn-outline" data-kanal="eposta">E-posta ile Gönder</button>
+            </div>
+          </form>
+
+          <aside class="order-summary" aria-labelledby="ozet-baslik">
+            <h2 id="ozet-baslik">Sipariş Özeti</h2>
+            <ul class="cart" id="sepet" aria-live="polite"></ul>
+            <p class="cart-empty" id="sepet-bos">Sepetin boş. Soldan ürün seçip ekleyebilir ya da <a href="koleksiyon.html">koleksiyona</a> göz atabilirsin.</p>
+            <dl class="totals">
+              <div><dt>Ara toplam</dt><dd id="ara-toplam">0 TL</dd></div>
+              <div><dt>Kargo</dt><dd>Onayda bildirilir</dd></div>
+              <div class="total"><dt>Toplam</dt><dd id="toplam">0 TL</dd></div>
+            </dl>
+            <p class="summary-contact">Sorun mu var? <a href="tel:+905526514641">0552 651 46 41</a> · <a href="mailto:artisisi@gmail.com">artisisi@gmail.com</a></p>
+          </aside>
+        </div>
+
+        <div class="order-success" id="basarili" hidden tabindex="-1">
+          <span class="about-icon" aria-hidden="true">✓</span>
+          <h2>Teşekkürler! Sipariş talebin hazır.</h2>
+          <p>Sipariş numaran: <strong id="siparis-no"></strong></p>
+          <p>Açılan WhatsApp / e-posta penceresinde mesajı <strong>gönder</strong>meyi unutma. Siparişini aldığımızda onay için seninle iletişime geçeceğiz.</p>
+          <a href="koleksiyon.html" class="btn-outline">Alışverişe devam et</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <p class="footer-brand">ArtIsis Accessories</p>
+        <p>El yapımı, doğal taş ve çelik takılar. Öğrenci dostu fiyatlarla.</p>
+      </div>
+      <div class="footer-col">
+        <h2 class="footer-title">İletişim</h2>
+        <ul class="footer-list">
+          <li><span aria-hidden="true">✉</span> <a href="mailto:artisisi@gmail.com">artisisi@gmail.com</a></li>
+          <li><span aria-hidden="true">☎</span> <a href="tel:+905526514641">0552 651 46 41</a></li>
+          <li><span aria-hidden="true">✆</span> <a href="https://wa.me/905526514641" target="_blank" rel="noopener">WhatsApp ile yaz</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2 class="footer-title">Sayfalar</h2>
+        <ul class="footer-list">
+          <li><a href="koleksiyon.html">Koleksiyon</a></li>
+          <li><a href="burclar.html">Burcuna Özel</a></li>
+          <li><a href="siparis.html">Sipariş Ver</a></li>
+          <li><a href="hakkimizda.html">Hakkımızda</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 ArtIsis Accessories — YBS215 Projesi</p>
+      <p>Ceren Özgür • Alanur Doğan • Hiranur Güçlü</p>
+    </div>
+  </footer>
+
+</body>
+</html>
